@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"automatedplantwatering\startup_stm32f103x6.o"
+"automatedplantwatering\lcd_txt.o"
+"automatedplantwatering\main.o"
+"automatedplantwatering\stm32f1xx_it.o"
+"automatedplantwatering\stm32f1xx_hal_msp.o"
+"automatedplantwatering\stm32f1xx_hal_gpio_ex.o"
+"automatedplantwatering\stm32f1xx_hal_adc.o"
+"automatedplantwatering\stm32f1xx_hal_adc_ex.o"
+"automatedplantwatering\stm32f1xx_hal.o"
+"automatedplantwatering\stm32f1xx_hal_rcc.o"
+"automatedplantwatering\stm32f1xx_hal_rcc_ex.o"
+"automatedplantwatering\stm32f1xx_hal_gpio.o"
+"automatedplantwatering\stm32f1xx_hal_dma.o"
+"automatedplantwatering\stm32f1xx_hal_cortex.o"
+"automatedplantwatering\stm32f1xx_hal_pwr.o"
+"automatedplantwatering\stm32f1xx_hal_flash.o"
+"automatedplantwatering\stm32f1xx_hal_flash_ex.o"
+"automatedplantwatering\stm32f1xx_hal_exti.o"
+"automatedplantwatering\stm32f1xx_hal_tim.o"
+"automatedplantwatering\stm32f1xx_hal_tim_ex.o"
+"automatedplantwatering\system_stm32f1xx.o"
+--strict --scatter "automatedplantwatering\automatedplantwatering.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "automatedplantwatering.map" -o automatedplantwatering\automatedplantwatering.axf

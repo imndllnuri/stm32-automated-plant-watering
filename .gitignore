@@ -1,0 +1,19 @@
+# Keil / MDK-ARM build artifacts
+Cubemx_keil/MDK-ARM/DebugConfig/
+Cubemx_keil/MDK-ARM/**/*.o
+Cubemx_keil/MDK-ARM/**/*.d
+Cubemx_keil/MDK-ARM/**/*.axf
+Cubemx_keil/MDK-ARM/**/*.hex
+Cubemx_keil/MDK-ARM/**/*.bin
+Cubemx_keil/MDK-ARM/**/*.htm
+Cubemx_keil/MDK-ARM/**/JLinkLog.txt
+Cubemx_keil/MDK-ARM/**/*.uvguix.*
+Cubemx_keil/MDK-ARM/**/Listings/
+Cubemx_keil/MDK-ARM/**/Objects/
+
+# Proteus simulation locks/backups
+proteus/*.pdsprj.*.workspace.xml
+proteus/*.bak
+
+# Large demo video, keep locally only
+Video/
